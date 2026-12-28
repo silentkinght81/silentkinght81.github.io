@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.silentkinght81.twa",
+        "sha256_cert_fingerprints": ["2F:EB:61:8E:F2:D0:26:EC:C5:5B:ED:CE:8E:A5:AD:12:12:63:FE:8A:BD:C1:33:E1:BB:A5:19:F9:06:3C:F5:58"]
+      }
+    }]
